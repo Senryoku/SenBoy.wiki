@@ -3,10 +3,11 @@
 | Donkey Kong | GB | Playable | |
 | Donkey Kong Land | GB | Playable | |
 | Donkey Kong Land 2 | GB | Playable | No known problem (not heavily tested). |
+| Dragon's Lair | GBC | Boot | Heavy graphical glitches (a naive HDMA implementation performs better than the current, that is supposed to be more accurate) |
 | Kirby's Dream Land | GB | Perfect |  |
 | Mario Tennis | GBC | Playable | Background scrolling is broken. |
 | Pokemon Red | GB | Perfect | No known problem. |
-| Pokemon Crystal | GBC | Playable | Color glitches. |
+| Pokemon Crystal | GBC | In Game | Color glitches. 'Reset' (jumps at 0x0000) when catching a Pokémon |
 | The Legend of Zelda: Link's Awakening | GB | Perfect|  |
-| The Legend of Zelda: Link's Awakening DX | GBC | Perfect| Don't try to use the printer! |
+| The Legend of Zelda: Link's Awakening DX | GBC | Perfect | Don't try to use the printer! |
 | The Legend of Zelda: Oracle or Ages/Seasons | GBC | Playable | Hangs/Crashes after a while. |
