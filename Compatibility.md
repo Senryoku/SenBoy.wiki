@@ -7,7 +7,7 @@
 | Kirby's Dream Land | GB | Perfect |  |
 | Mario Tennis | GBC | Playable | Background scrolling is broken. |
 | Pokemon Red | GB | Perfect | No known problem. |
-| Pokemon Crystal | GBC | In Game | Color glitches. 'Reset' (jumps at 0x0000) when catching a Pokémon |
+| Pokemon Crystal | GBC | In Game | Color glitches. |
 | The Legend of Zelda: Link's Awakening | GB | Perfect|  |
 | The Legend of Zelda: Link's Awakening DX | GBC | Perfect | Don't try to use the printer! |
-| The Legend of Zelda: Oracle or Ages/Seasons | GBC | Playable | Hangs/Crashes after a while. |
+| The Legend of Zelda: Oracle or Ages/Seasons | GBC | Playable | No known problem (not heavily tested). |
