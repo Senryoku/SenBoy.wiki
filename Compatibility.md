@@ -11,6 +11,7 @@
 | Mario Tennis | GBC | Playable | Background scrolling is broken. |
 | Pokemon Red | GB | Perfect | No known problem. |
 | Pokemon Crystal | GBC | Playable | Color glitches. One trainer battle north of Cherrygrove City reset the game. |
+| Shantae | GBC | Playable | |
 | Super Mario Land | GB | Playable | No known problem. |
 | The Legend of Zelda: Link's Awakening | GB | Perfect|  |
 | The Legend of Zelda: Link's Awakening DX | GBC | Perfect | Don't try to use the printer! |
