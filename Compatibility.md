@@ -5,7 +5,7 @@
 | Donkey Kong | GB | Playable | |
 | Donkey Kong Land | GB | Playable | |
 | Donkey Kong Land 2 | GB | Playable | No known problem (not heavily tested). |
-| Dragon's Lair | GBC | Boot | Heavy graphical glitches (a naive HDMA implementation performs better than the current, that is supposed to be more accurate) |
+| Dragon's Lair | GBC | Playable | No known problem (not heavily tested). |
 | Kirby's Dream Land | GB | Perfect |  |
 | Kirby's Dream Land 2 | GB | Playable | No known problem  |
 | Mario Tennis | GBC | Playable | Background scrolling is broken. |
