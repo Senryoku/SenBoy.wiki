@@ -8,7 +8,7 @@
 | Dragon's Lair | GBC | Playable | No known problem (not heavily tested). |
 | Kirby's Dream Land | GB | Perfect |  |
 | Kirby's Dream Land 2 | GB | Playable | No known problem  |
-| Mario Tennis | GBC | Playable | Background scrolling is broken. |
+| Mario Tennis | GBC | Playable | No known problem |
 | Pokemon Red | GB | Perfect | No known problem. |
 | Pokemon Crystal | GBC | Playable | One trainer battle north of Cherrygrove City reset the game. |
 | Shantae | GBC | Playable | |
