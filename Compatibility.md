@@ -10,7 +10,7 @@
 | Kirby's Dream Land 2 | GB | Playable | No known problem  |
 | Mario Tennis | GBC | Playable | No known problem |
 | Pokemon Red | GB | Perfect | No known problem. |
-| Pokemon Crystal | GBC | Playable | One trainer battle north of Cherrygrove City reset the game. |
+| Pokemon Crystal | GBC | Playable | Entering a trainer battle sometimes resets the game (Needs testing to see if still occuring after interrupt rework) |
 | Shantae | GBC | Playable | |
 | Super Mario Land | GB | Playable | No known problem. |
 | The Legend of Zelda: Link's Awakening | GB | Perfect|  |
